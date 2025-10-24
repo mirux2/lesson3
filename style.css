@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #ffc0cb;
+}
+h3 {
+  color: #800000;
+}
+.title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.title h3 {
+  line-height: 128px;
+}
+.logo {
+  width: 128px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.info {
+  margin: 6px 12px;
+}
+
+.cakes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5%;
+  margin-bottom: 24px;
+}
+
+.cake {
+  width: 47.5%;
+  margin-bottom: 12px;
+}
+
+.cake img {
+  width: 100%;
+}
+
+footer {
+  height: 64px;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+footer p {
+  color: white;
+  line-height: 64px;
+  text-align: center;
+}
